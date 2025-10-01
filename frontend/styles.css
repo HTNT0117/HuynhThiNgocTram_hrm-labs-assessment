@@ -1,0 +1,17 @@
+*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial}
+body{margin:0;background:#f6f7f9;color:#1f2937}
+.container{max-width:980px;margin:40px auto;padding:0 16px}
+h1{margin-bottom:8px}
+.hint{color:#6b7280;margin-top:0}
+.card{background:#fff;border-radius:16px;padding:16px 16px 24px;margin:16px 0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.row{display:flex;gap:12px;margin-bottom:10px;align-items:center}
+.row label{min-width:140px}
+input,select{flex:1;padding:8px 10px;border:1px solid #e5e7eb;border-radius:10px}
+button{padding:10px 14px;border:none;border-radius:10px;background:#2563eb;color:#fff;cursor:pointer}
+button.secondary{background:#111827}
+button.small{padding:6px 10px;font-size:12px}
+.table{width:100%;border-collapse:collapse;margin-top:10px}
+.table th,.table td{border-bottom:1px solid #e5e7eb;padding:8px 10px;text-align:left}
+.status-badge{padding:4px 10px;border-radius:999px;font-size:12px;display:inline-block}
+.badge-approved{background:#d1fae5;color:#065f46}
+.badge-pending{background:#fee2e2;color:#991b1b}

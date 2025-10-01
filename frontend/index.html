@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HRM Labs – Demo Frontend</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>HRM Labs – HRM Demo</h1>
+    <section class="card">
+      <h2>Add Employee</h2>
+      <form id="employee-form">
+        <div class="row">
+          <label>Name</label>
+          <input type="text" id="emp-name" required placeholder="Jane Doe" />
+        </div>
+        <div class="row">
+          <label>Department</label>
+          <input type="text" id="emp-dept" required placeholder="Engineering" />
+        </div>
+        <div class="row">
+          <label>Leave Balance</label>
+          <input type="number" id="emp-balance" required min="0" value="5" />
+        </div>
+        <button type="submit">Add Employee</button>
+      </form>
+      <button id="btn-load-emps" class="secondary">View All Employees</button>
+      <table id="emp-table" class="table">
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Department</th><th>Leave Balance</th><th>Action</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Create Leave Request</h2>
+      <form id="leave-form">
+        <div class="row">
+          <label>Employee</label>
+          <select id="leave-emp"></select>
+        </div>
+        <div class="row">
+          <label>Start Date</label>
+          <input type="date" id="leave-start" required />
+        </div>
+        <div class="row">
+          <label>End Date</label>
+          <input type="date" id="leave-end" required />
+        </div>
+        <div class="row">
+          <label>Reason</label>
+          <input type="text" id="leave-reason" required placeholder="Vacation"/>
+        </div>
+        <button type="submit">Create Leave</button>
+      </form>
+      <button id="btn-load-leave" class="secondary">View All Leave Requests</button>
+      <table id="leave-table" class="table">
+        <thead>
+          <tr><th>ID</th><th>Employee</th><th>Start</th><th>End</th><th>Reason</th><th>Status</th><th>Action</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
